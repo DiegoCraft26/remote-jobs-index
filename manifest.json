@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T18:19:09Z",
+  "generated_at": "2026-12-30T18:29:41Z",
   "attribution": "Company directory from LastRound AI Hiring Data (github.com/fyrosofttech/lastroundai-hiring-data, CC BY 4.0); https://lastroundai.com/blog/salary-transparency-study-2026",
   "counts": {
     "companies": 8690,
@@ -13,9 +13,9 @@
   },
   "directory": {
     "path": "directory.json.gz",
-    "sha256": "f3caa93a83a4c5a9075582cf05ed682f7ebba7d40a82a8786f002fc987a9e9e4",
+    "sha256": "629eb34112df93f4b2fb71ee3b655763facee380fee7c8e70c0d5f74cecea1a3",
     "records": 8690,
-    "bytes": 155946
+    "bytes": 161762
   },
   "shards": [
     {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T18:37:47Z",
+  "generated_at": "2026-12-30T18:42:05Z",
   "attribution": "Company directory from LastRound AI Hiring Data (github.com/fyrosofttech/lastroundai-hiring-data, CC BY 4.0); https://lastroundai.com/blog/salary-transparency-study-2026",
   "counts": {
     "companies": 8690,
@@ -35,9 +35,9 @@
     {
       "ats": "ashby",
       "path": "jobs/ashby.jsonl.gz",
-      "sha256": "8938b88baa42ffc442b25f366adeb1ccf87f565bb9a351b50f2b1cfeb853ff10",
+      "sha256": "f5c26ff9f737c515f8a1bfa1c8aff73f85cdae8a0d1b97216917e99c3b20cbb3",
       "records": 45137,
-      "bytes": 5657094
+      "bytes": 5657031
     }
   ]
 }

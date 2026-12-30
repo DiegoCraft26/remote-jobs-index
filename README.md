@@ -6,6 +6,16 @@ Daily public index used by the Apify actor [remote-jobs-latam](https://apify.com
 - `directory.json.gz` — company boards (ATS vendor + slug), with optional inferred company domain.
 - `jobs/<ats>.jsonl.gz` — compact active job records per ATS.
 
+## Usage
+
+Base URL: `https://diegocraft26.github.io/remote-jobs-index`
+
+```bash
+curl -s https://diegocraft26.github.io/remote-jobs-index/manifest.json | jq
+```
+
+The Apify actor loads this index by default (`source: "index"`); override with `indexUrl` or `MULTI_ATS_INDEX_BASE`.
+
 ## Attribution
 
 Company directory built from the open dataset

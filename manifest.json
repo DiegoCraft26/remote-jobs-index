@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T10:18:13Z",
+  "generated_at": "2026-12-31T10:21:14Z",
   "attribution": "Company directory from LastRound AI Hiring Data (github.com/fyrosofttech/lastroundai-hiring-data, CC BY 4.0); https://lastroundai.com/blog/salary-transparency-study-2026",
   "counts": {
     "companies": 8562,
@@ -21,23 +21,34 @@
     {
       "ats": "greenhouse",
       "path": "jobs/greenhouse.jsonl.gz",
-      "sha256": "669355ef78506f45f4d13ef17f245b0dbfb1ef9564777a990c924e6ad964486b",
+      "sha256": "95a6fbdb3d0c919675770f4463d59bd3ea0149cece5d64dad86438d27dee1465",
       "records": 153550,
-      "bytes": 13919927
+      "bytes": 13920114
     },
     {
       "ats": "lever",
       "path": "jobs/lever.jsonl.gz",
-      "sha256": "fbf134a82d3d73ebd3fc8a729f0663b06fc5c9e6ac144f9a203f945f71c1edbb",
+      "sha256": "a5c764e035a22c81c5df55590c90af3d55a7e0c50e7b51d6d84b351c292a6fff",
       "records": 60338,
-      "bytes": 6950712
+      "bytes": 6951667
     },
     {
       "ats": "ashby",
       "path": "jobs/ashby.jsonl.gz",
-      "sha256": "f18b2e8d086bbfa5f13c61297fb91cf0c5f6142e5a40fc41d580e75f32a6ad8e",
+      "sha256": "cebbbf15b723e94c1322bce66d5c0c87f4fa76ed789958c121e96b76764a11f6",
       "records": 45900,
-      "bytes": 5747498
+      "bytes": 5748023
     }
-  ]
+  ],
+  "compact": {
+    "path": "jobs/compact.jsonl.gz",
+    "sha256": "4fb2d31e19b8afb7bc84af64417b68c2acf737c3e851bbdd3284e240deee6200",
+    "records": 4383,
+    "bytes": 610867,
+    "excluded_codes": [
+      "OTHER_REGION",
+      "US_ONLY",
+      "unknown"
+    ]
+  }
 }

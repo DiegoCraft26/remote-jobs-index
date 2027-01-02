@@ -1,50 +1,50 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T10:14:09Z",
+  "generated_at": "2027-01-02T10:23:50Z",
   "attribution": "Company directory from LastRound AI Hiring Data (github.com/fyrosofttech/lastroundai-hiring-data, CC BY 4.0); https://lastroundai.com/blog/salary-transparency-study-2026",
   "counts": {
-    "companies": 8658,
-    "jobs": 260214,
+    "companies": 8651,
+    "jobs": 258850,
     "by_ats": {
-      "greenhouse": 153965,
-      "lever": 60725,
-      "ashby": 45524
+      "greenhouse": 152997,
+      "lever": 60410,
+      "ashby": 45443
     }
   },
   "directory": {
     "path": "directory.json.gz",
-    "sha256": "a852dac4a5aa84a2fd20ac82f2ce5d6b5123581ee93b177ebe39d5805ac93914",
-    "records": 8658,
-    "bytes": 161512
+    "sha256": "40b6c0e1ff5b92c01a356a89ab42c2ebc40debfdf0014456cc35aa60a4e4c991",
+    "records": 8651,
+    "bytes": 161389
   },
   "shards": [
     {
       "ats": "greenhouse",
       "path": "jobs/greenhouse.jsonl.gz",
-      "sha256": "96f55e521e176cabda64eab887460a6316a87c6651613d0e65cb57c9b999f2b6",
-      "records": 153965,
-      "bytes": 13997999
+      "sha256": "b86bf9661601f9fdacb57187fea0508abd348cfa80fd4a5d5072cc511119ff22",
+      "records": 152997,
+      "bytes": 13910828
     },
     {
       "ats": "lever",
       "path": "jobs/lever.jsonl.gz",
-      "sha256": "005c8fb4fceb8fb73d29f1a9f9fbfad6c81480ef6860f9670dd4fa89675df263",
-      "records": 60725,
-      "bytes": 7004421
+      "sha256": "3ca768ceeb78e2e3b5d99eadf21652e2dbddf189df2446a9f7b5125270cbe33d",
+      "records": 60410,
+      "bytes": 6971033
     },
     {
       "ats": "ashby",
       "path": "jobs/ashby.jsonl.gz",
-      "sha256": "e1153fc0afb518aeb1d700448adf934bce8b628fbe55cc4ae69ce8318e7c20cd",
-      "records": 45524,
-      "bytes": 5743071
+      "sha256": "08d8b1b8db2980d87c7d16c88b3a34b93deab1e6784f194e37c8572eb6d9b2c3",
+      "records": 45443,
+      "bytes": 5730856
     }
   ],
   "compact": {
     "path": "jobs/compact.jsonl.gz",
-    "sha256": "01ecaa03dc6cb9b2f6251da1627ae75f7832b43c03d3bef273c2902c01407bbe",
-    "records": 4394,
-    "bytes": 615473,
+    "sha256": "4c04105a7f9976e42dcb8dd1c44374d65bd1134d21126efd6df1f810781c16bb",
+    "records": 4357,
+    "bytes": 609696,
     "excluded_codes": [
       "OTHER_REGION",
       "US_ONLY",
